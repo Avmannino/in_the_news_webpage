@@ -17,6 +17,7 @@
 
   --heading-font: "Oswald", sans-serif;
   --body-font: "Inter", sans-serif;
+  --news-font: "Playfair Display", Georgia, serif;
 
   font-family: var(--body-font);
   color: var(--text-color);
